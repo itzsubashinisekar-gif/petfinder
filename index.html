@@ -1,0 +1,660 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>PawFinder — Reuniting Pets With Their Families</title>
+  <meta name="description" content="PawFinder helps pet lovers report and find missing pets. Join our community of pet lovers and help reunite lost pets with their families." />
+  <meta property="og:title" content="PawFinder — Reuniting Pets With Their Families" />
+  <meta property="og:description" content="Report and find missing pets. Join our community and help reunite lost pets with their families." />
+  <meta property="og:type" content="website" />
+  <link rel="stylesheet" href="style.css" />
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🐾</text></svg>" />
+</head>
+<body>
+
+  <!-- ═══════════════════════════════════════════════════════════
+       NAVIGATION
+       ═══════════════════════════════════════════════════════════ -->
+  <nav class="navbar" id="navbar">
+    <div class="container">
+      <a href="#" class="nav-logo">
+        <div class="logo-icon">🐾</div>
+        <span>PawFinder</span>
+      </a>
+      <div class="nav-links" id="navLinks">
+        <a href="#home" class="active">Home</a>
+        <a href="#how-it-works">How It Works</a>
+        <a href="#missing-pets">Missing Pets</a>
+        <a href="#success-stories">Success Stories</a>
+        <a href="#report">Report Pet</a>
+      </div>
+      <a href="#report" class="btn btn-primary btn-sm nav-cta desktop-only">🚨 Report Missing Pet</a>
+      <button class="nav-hamburger" id="navHamburger" aria-label="Toggle menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- ═══════════════════════════════════════════════════════════
+       HERO SECTION
+       ═══════════════════════════════════════════════════════════ -->
+  <section class="hero" id="home">
+    <div class="hero-bg"></div>
+    <div class="hero-paw">🐾</div>
+    <div class="hero-paw">🐾</div>
+    <div class="hero-paw">🐾</div>
+    <div class="hero-paw">🐾</div>
+    <div class="hero-paw">🐾</div>
+    <div class="hero-paw">🐾</div>
+    <div class="container">
+      <div class="hero-badge">
+        <span class="badge-dot"></span>
+        Over 12,000+ Pets Reunited Successfully
+      </div>
+      <h1 class="hero-title">
+        Reuniting <span class="gradient-text">Missing Pets</span><br />
+        With Their Families
+      </h1>
+      <p class="hero-subtitle">
+        Every lost pet deserves to come home. PawFinder connects communities to help find
+        missing pets faster through real-time alerts, smart search, and the power of people.
+      </p>
+      <div class="hero-ctas">
+        <a href="#report" class="btn btn-accent btn-lg">🚨 Report Missing Pet</a>
+        <a href="#missing-pets" class="btn btn-outline btn-lg">🔍 Browse Missing Pets</a>
+      </div>
+      <div class="hero-stats">
+        <div class="hero-stat">
+          <div class="hero-stat-number" data-count="12453">0</div>
+          <div class="hero-stat-label">Pets Reunited</div>
+        </div>
+        <div class="hero-stat">
+          <div class="hero-stat-number" data-count="85000">0</div>
+          <div class="hero-stat-label">Active Searchers</div>
+        </div>
+        <div class="hero-stat">
+          <div class="hero-stat-number" data-count="340">0</div>
+          <div class="hero-stat-label">Cities Covered</div>
+        </div>
+        <div class="hero-stat">
+          <div class="hero-stat-number" data-count="94" data-suffix="%">0</div>
+          <div class="hero-stat-label">Success Rate</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════════════════════════
+       HOW IT WORKS
+       ═══════════════════════════════════════════════════════════ -->
+  <section class="section how-it-works" id="how-it-works">
+    <div class="container">
+      <div class="text-center">
+        <div class="section-label"><span class="dot"></span> How It Works</div>
+        <h2 class="section-title mx-auto">Three Simple Steps to<br />Bring Your Pet Home</h2>
+        <p class="section-subtitle mx-auto">Our streamlined process makes it easy to report and find missing pets in your area.</p>
+      </div>
+      <div class="steps-grid">
+        <div class="step-card reveal">
+          <div class="step-icon">📝<span class="step-number">1</span></div>
+          <h3 class="step-title">Report Your Pet</h3>
+          <p class="step-desc">Fill out a quick form with your pet's details, photo, and last known location. It only takes 2 minutes.</p>
+        </div>
+        <div class="step-card reveal reveal-delay-2">
+          <div class="step-icon">📡<span class="step-number">2</span></div>
+          <h3 class="step-title">Alert Goes Live</h3>
+          <p class="step-desc">Instant alerts are sent to thousands of pet lovers in your area. Your community starts searching immediately.</p>
+        </div>
+        <div class="step-card reveal reveal-delay-4">
+          <div class="step-icon">❤️<span class="step-number">3</span></div>
+          <h3 class="step-title">Reunite & Celebrate</h3>
+          <p class="step-desc">When someone spots your pet, you're notified instantly. 94% of pets are reunited within 48 hours.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════════════════════════
+       MISSING PETS
+       ═══════════════════════════════════════════════════════════ -->
+  <section class="section missing-pets" id="missing-pets">
+    <div class="container">
+      <div class="text-center">
+        <div class="section-label"><span class="dot"></span> Missing Pets</div>
+        <h2 class="section-title mx-auto">Recently Reported Missing</h2>
+        <p class="section-subtitle mx-auto">Help us bring these pets home. Share their profiles and keep an eye out in your neighborhood.</p>
+      </div>
+      <div class="filter-bar" id="filterBar">
+        <button class="filter-pill active" data-filter="all">🐾 All Pets</button>
+        <button class="filter-pill" data-filter="dog">🐶 Dogs</button>
+        <button class="filter-pill" data-filter="cat">🐱 Cats</button>
+        <button class="filter-pill" data-filter="bird">🐦 Birds</button>
+        <button class="filter-pill" data-filter="other">🐰 Other</button>
+      </div>
+      <div class="pets-grid" id="petsGrid">
+
+        <!-- Pet Card 1 -->
+        <div class="pet-card reveal" data-type="dog">
+          <div class="pet-card-image">
+            <img src="https://images.unsplash.com/photo-1587300003388-59208cc962cb?w=400&h=300&fit=crop" alt="Buddy" />
+            <span class="pet-urgency urgent">🔴 Urgent</span>
+            <span class="pet-type-badge">🐶</span>
+          </div>
+          <div class="pet-card-body">
+            <h3 class="pet-name">Buddy</h3>
+            <p class="pet-breed">Golden Retriever • Male • 3 years</p>
+            <div class="pet-info-row"><span class="icon">📍</span> Central Park, New York</div>
+            <div class="pet-info-row"><span class="icon">📅</span> Last seen: Feb 24, 2026</div>
+          </div>
+          <div class="pet-card-footer">
+            <a href="#" class="btn btn-primary btn-sm">View Details</a>
+            <button class="pet-share-btn" aria-label="Share">↗</button>
+          </div>
+        </div>
+
+        <!-- Pet Card 2 -->
+        <div class="pet-card reveal reveal-delay-1" data-type="cat">
+          <div class="pet-card-image">
+            <img src="https://images.unsplash.com/photo-1514888286974-6c03e2ca1dba?w=400&h=300&fit=crop" alt="Luna" />
+            <span class="pet-urgency recent">🟡 Recent</span>
+            <span class="pet-type-badge">🐱</span>
+          </div>
+          <div class="pet-card-body">
+            <h3 class="pet-name">Luna</h3>
+            <p class="pet-breed">Tabby Cat • Female • 2 years</p>
+            <div class="pet-info-row"><span class="icon">📍</span> Brooklyn Heights, NY</div>
+            <div class="pet-info-row"><span class="icon">📅</span> Last seen: Feb 25, 2026</div>
+          </div>
+          <div class="pet-card-footer">
+            <a href="#" class="btn btn-primary btn-sm">View Details</a>
+            <button class="pet-share-btn" aria-label="Share">↗</button>
+          </div>
+        </div>
+
+        <!-- Pet Card 3 -->
+        <div class="pet-card reveal reveal-delay-2" data-type="dog">
+          <div class="pet-card-image">
+            <img src="https://images.unsplash.com/photo-1561037404-61cd46aa615b?w=400&h=300&fit=crop" alt="Max" />
+            <span class="pet-urgency urgent">🔴 Urgent</span>
+            <span class="pet-type-badge">🐶</span>
+          </div>
+          <div class="pet-card-body">
+            <h3 class="pet-name">Max</h3>
+            <p class="pet-breed">German Shepherd • Male • 5 years</p>
+            <div class="pet-info-row"><span class="icon">📍</span> Sunset Blvd, Los Angeles</div>
+            <div class="pet-info-row"><span class="icon">📅</span> Last seen: Feb 23, 2026</div>
+          </div>
+          <div class="pet-card-footer">
+            <a href="#" class="btn btn-primary btn-sm">View Details</a>
+            <button class="pet-share-btn" aria-label="Share">↗</button>
+          </div>
+        </div>
+
+        <!-- Pet Card 4 -->
+        <div class="pet-card reveal reveal-delay-3" data-type="cat">
+          <div class="pet-card-image">
+            <img src="https://images.unsplash.com/photo-1573865526739-10659fec78a5?w=400&h=300&fit=crop" alt="Whiskers" />
+            <span class="pet-urgency normal">🟣 Active</span>
+            <span class="pet-type-badge">🐱</span>
+          </div>
+          <div class="pet-card-body">
+            <h3 class="pet-name">Whiskers</h3>
+            <p class="pet-breed">Persian Cat • Male • 4 years</p>
+            <div class="pet-info-row"><span class="icon">📍</span> Downtown Chicago, IL</div>
+            <div class="pet-info-row"><span class="icon">📅</span> Last seen: Feb 22, 2026</div>
+          </div>
+          <div class="pet-card-footer">
+            <a href="#" class="btn btn-primary btn-sm">View Details</a>
+            <button class="pet-share-btn" aria-label="Share">↗</button>
+          </div>
+        </div>
+
+        <!-- Pet Card 5 -->
+        <div class="pet-card reveal reveal-delay-4" data-type="bird">
+          <div class="pet-card-image">
+            <img src="https://images.unsplash.com/photo-1552728089-57bdde30beb3?w=400&h=300&fit=crop" alt="Kiwi" />
+            <span class="pet-urgency recent">🟡 Recent</span>
+            <span class="pet-type-badge">🐦</span>
+          </div>
+          <div class="pet-card-body">
+            <h3 class="pet-name">Kiwi</h3>
+            <p class="pet-breed">Budgie Parakeet • Male • 1 year</p>
+            <div class="pet-info-row"><span class="icon">📍</span> Mission District, San Francisco</div>
+            <div class="pet-info-row"><span class="icon">📅</span> Last seen: Feb 25, 2026</div>
+          </div>
+          <div class="pet-card-footer">
+            <a href="#" class="btn btn-primary btn-sm">View Details</a>
+            <button class="pet-share-btn" aria-label="Share">↗</button>
+          </div>
+        </div>
+
+        <!-- Pet Card 6 -->
+        <div class="pet-card reveal reveal-delay-5" data-type="other">
+          <div class="pet-card-image">
+            <img src="https://images.unsplash.com/photo-1585110396000-c9ffd4e4b308?w=400&h=300&fit=crop" alt="Coco" />
+            <span class="pet-urgency normal">🟣 Active</span>
+            <span class="pet-type-badge">🐰</span>
+          </div>
+          <div class="pet-card-body">
+            <h3 class="pet-name">Coco</h3>
+            <p class="pet-breed">Holland Lop Rabbit • Female • 2 years</p>
+            <div class="pet-info-row"><span class="icon">📍</span> Capitol Hill, Seattle</div>
+            <div class="pet-info-row"><span class="icon">📅</span> Last seen: Feb 24, 2026</div>
+          </div>
+          <div class="pet-card-footer">
+            <a href="#" class="btn btn-primary btn-sm">View Details</a>
+            <button class="pet-share-btn" aria-label="Share">↗</button>
+          </div>
+        </div>
+
+      </div>
+      <div class="pets-view-all reveal">
+        <a href="#" class="btn btn-outline">View All Missing Pets →</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════════════════════════
+       REPORT MISSING PET FORM
+       ═══════════════════════════════════════════════════════════ -->
+  <section class="section report-section" id="report">
+    <div class="container">
+      <div class="text-center">
+        <div class="section-label"><span class="dot"></span> Report a Pet</div>
+        <h2 class="section-title mx-auto">Report Your Missing Pet</h2>
+        <p class="section-subtitle mx-auto">Fill out the form below and we'll alert thousands of pet lovers in your area immediately.</p>
+      </div>
+      <div class="report-form-wrapper reveal">
+        <div class="report-form-card">
+          <div class="form-steps">
+            <div class="form-step active" data-step="1">
+              <div class="form-step-number">1</div>
+              <span class="form-step-label">Pet Info</span>
+            </div>
+            <div class="form-step-connector"></div>
+            <div class="form-step" data-step="2">
+              <div class="form-step-number">2</div>
+              <span class="form-step-label">Location</span>
+            </div>
+            <div class="form-step-connector"></div>
+            <div class="form-step" data-step="3">
+              <div class="form-step-number">3</div>
+              <span class="form-step-label">Contact</span>
+            </div>
+          </div>
+
+          <form id="reportForm" novalidate>
+            <!-- Page 1: Pet Info -->
+            <div class="form-page active" data-page="1">
+              <div class="form-row">
+                <div class="form-group">
+                  <label class="form-label" for="petName">Pet Name *</label>
+                  <input type="text" class="form-input" id="petName" placeholder="e.g. Buddy" required />
+                  <div class="form-error">Please enter your pet's name</div>
+                </div>
+                <div class="form-group">
+                  <label class="form-label" for="petType">Pet Type *</label>
+                  <select class="form-select" id="petType" required>
+                    <option value="">Select type...</option>
+                    <option value="dog">🐶 Dog</option>
+                    <option value="cat">🐱 Cat</option>
+                    <option value="bird">🐦 Bird</option>
+                    <option value="rabbit">🐰 Rabbit</option>
+                    <option value="other">Other</option>
+                  </select>
+                  <div class="form-error">Please select a pet type</div>
+                </div>
+              </div>
+              <div class="form-row">
+                <div class="form-group">
+                  <label class="form-label" for="petBreed">Breed</label>
+                  <input type="text" class="form-input" id="petBreed" placeholder="e.g. Golden Retriever" />
+                </div>
+                <div class="form-group">
+                  <label class="form-label" for="petColor">Color / Markings</label>
+                  <input type="text" class="form-input" id="petColor" placeholder="e.g. Golden with white chest" />
+                </div>
+              </div>
+              <div class="form-group">
+                <label class="form-label">Pet Photo</label>
+                <div class="file-upload" id="fileUpload">
+                  <div class="file-upload-icon">📸</div>
+                  <p class="file-upload-text">
+                    Drag & drop a photo here or <span>browse files</span>
+                  </p>
+                  <input type="file" id="petPhoto" accept="image/*" style="display:none" />
+                </div>
+              </div>
+              <div class="form-group">
+                <label class="form-label" for="petDescription">Description</label>
+                <textarea class="form-textarea" id="petDescription" placeholder="Any distinguishing features, collar color, microchip info, behavior traits..."></textarea>
+              </div>
+            </div>
+
+            <!-- Page 2: Location -->
+            <div class="form-page" data-page="2">
+              <div class="form-group">
+                <label class="form-label" for="lastLocation">Last Known Location *</label>
+                <input type="text" class="form-input" id="lastLocation" placeholder="e.g. Central Park, New York" required />
+                <div class="form-error">Please enter the last seen location</div>
+              </div>
+              <div class="form-row">
+                <div class="form-group">
+                  <label class="form-label" for="lastDate">Date Last Seen *</label>
+                  <input type="date" class="form-input" id="lastDate" required />
+                  <div class="form-error">Please enter the date</div>
+                </div>
+                <div class="form-group">
+                  <label class="form-label" for="lastTime">Time Last Seen</label>
+                  <input type="time" class="form-input" id="lastTime" />
+                </div>
+              </div>
+              <div class="form-group">
+                <label class="form-label" for="areaDetails">Area Details</label>
+                <textarea class="form-textarea" id="areaDetails" placeholder="Nearby landmarks, cross streets, parks, or buildings..."></textarea>
+              </div>
+            </div>
+
+            <!-- Page 3: Contact -->
+            <div class="form-page" data-page="3">
+              <div class="form-row">
+                <div class="form-group">
+                  <label class="form-label" for="ownerName">Your Name *</label>
+                  <input type="text" class="form-input" id="ownerName" placeholder="Full name" required />
+                  <div class="form-error">Please enter your name</div>
+                </div>
+                <div class="form-group">
+                  <label class="form-label" for="ownerPhone">Phone Number *</label>
+                  <input type="tel" class="form-input" id="ownerPhone" placeholder="+1 (555) 000-0000" required />
+                  <div class="form-error">Please enter your phone number</div>
+                </div>
+              </div>
+              <div class="form-group">
+                <label class="form-label" for="ownerEmail">Email Address *</label>
+                <input type="email" class="form-input" id="ownerEmail" placeholder="you@example.com" required />
+                <div class="form-error">Please enter a valid email</div>
+              </div>
+              <div class="form-group">
+                <label class="form-label" for="reward">Reward (Optional)</label>
+                <input type="text" class="form-input" id="reward" placeholder="e.g. $500 reward for safe return" />
+              </div>
+            </div>
+
+            <div class="form-nav">
+              <button type="button" class="btn btn-outline" id="formPrev" style="visibility:hidden">← Previous</button>
+              <button type="button" class="btn btn-primary" id="formNext">Next Step →</button>
+            </div>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════════════════════════
+       SUCCESS STORIES
+       ═══════════════════════════════════════════════════════════ -->
+  <section class="section success-stories" id="success-stories">
+    <div class="container">
+      <div class="text-center">
+        <div class="section-label"><span class="dot"></span> Success Stories</div>
+        <h2 class="section-title mx-auto">Happy Reunions ❤️</h2>
+        <p class="section-subtitle mx-auto">These pets found their way home thanks to our amazing community. Your pet could be next!</p>
+      </div>
+      <div class="stories-grid">
+        <div class="story-card reveal">
+          <div class="story-image">
+            <img src="https://images.unsplash.com/photo-1530281700549-e82e7bf110d6?w=400&h=280&fit=crop" alt="Charlie reunited" />
+            <div class="story-reunion-badge">✅ Reunited in 12 hours</div>
+          </div>
+          <div class="story-body">
+            <h3 class="story-title">Charlie's Amazing Homecoming</h3>
+            <p class="story-text">Charlie went missing during a thunderstorm. Thanks to PawFinder alerts, a neighbor 3 blocks away recognized him and brought him home safe.</p>
+            <div class="story-meta">
+              <div class="story-author">
+                <div class="story-author-avatar">SK</div>
+                <div>
+                  <div class="story-author-name">Sarah K.</div>
+                  <div class="story-author-date">Jan 2026</div>
+                </div>
+              </div>
+              <div class="story-hearts" data-hearts="234">❤️ 234</div>
+            </div>
+          </div>
+        </div>
+        <div class="story-card reveal reveal-delay-2">
+          <div class="story-image">
+            <img src="https://images.unsplash.com/photo-1574158622682-e40e69881006?w=400&h=280&fit=crop" alt="Mimi reunited" />
+            <div class="story-reunion-badge">✅ Reunited in 48 hours</div>
+          </div>
+          <div class="story-body">
+            <h3 class="story-title">Mimi Found 5 Miles Away</h3>
+            <p class="story-text">Mimi slipped out an open window. A PawFinder member spotted her near a café downtown. She's now safely back home with her favorite blanket.</p>
+            <div class="story-meta">
+              <div class="story-author">
+                <div class="story-author-avatar">JD</div>
+                <div>
+                  <div class="story-author-name">James D.</div>
+                  <div class="story-author-date">Dec 2025</div>
+                </div>
+              </div>
+              <div class="story-hearts" data-hearts="189">❤️ 189</div>
+            </div>
+          </div>
+        </div>
+        <div class="story-card reveal reveal-delay-4">
+          <div class="story-image">
+            <img src="https://images.unsplash.com/photo-1548199973-03cce0bbc87b?w=400&h=280&fit=crop" alt="Rocky reunited" />
+            <div class="story-reunion-badge">✅ Reunited in 6 hours</div>
+          </div>
+          <div class="story-body">
+            <h3 class="story-title">Rocky's Park Adventure</h3>
+            <p class="story-text">Rocky bolted during an off-leash session. Within minutes, 50+ alerts went out and a jogger found him cooling off by a creek nearby.</p>
+            <div class="story-meta">
+              <div class="story-author">
+                <div class="story-author-avatar">MR</div>
+                <div>
+                  <div class="story-author-name">Maria R.</div>
+                  <div class="story-author-date">Feb 2026</div>
+                </div>
+              </div>
+              <div class="story-hearts" data-hearts="312">❤️ 312</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════════════════════════
+       COMMUNITY STATS
+       ═══════════════════════════════════════════════════════════ -->
+  <section class="section community-stats" id="community-stats">
+    <div class="container">
+      <div class="text-center">
+        <div class="section-label"><span class="dot"></span> Our Impact</div>
+        <h2 class="section-title mx-auto">The PawFinder Community</h2>
+        <p class="section-subtitle mx-auto">A growing network of pet lovers making a real difference every single day.</p>
+      </div>
+      <div class="stats-grid">
+        <div class="stat-card reveal">
+          <div class="stat-icon">🐾</div>
+          <div class="stat-number" data-count="12453">0</div>
+          <div class="stat-label">Pets Reunited</div>
+        </div>
+        <div class="stat-card reveal reveal-delay-1">
+          <div class="stat-icon">👥</div>
+          <div class="stat-number" data-count="85000" data-suffix="+">0</div>
+          <div class="stat-label">Active Community Members</div>
+        </div>
+        <div class="stat-card reveal reveal-delay-2">
+          <div class="stat-icon">🌍</div>
+          <div class="stat-number" data-count="340">0</div>
+          <div class="stat-label">Cities Covered</div>
+        </div>
+        <div class="stat-card reveal reveal-delay-3">
+          <div class="stat-icon">⚡</div>
+          <div class="stat-number" data-count="94" data-suffix="%">0</div>
+          <div class="stat-label">Success Rate</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════════════════════════
+       TESTIMONIALS
+       ═══════════════════════════════════════════════════════════ -->
+  <section class="section testimonials" id="testimonials">
+    <div class="container">
+      <div class="text-center">
+        <div class="section-label"><span class="dot"></span> Testimonials</div>
+        <h2 class="section-title mx-auto">What Pet Owners Say</h2>
+        <p class="section-subtitle mx-auto">Real stories from real people who found their beloved pets through PawFinder.</p>
+      </div>
+      <div class="testimonial-carousel" id="testimonialCarousel">
+        <div class="carousel-track" id="carouselTrack">
+          <div class="testimonial-card">
+            <div class="testimonial-card-inner">
+              <div class="testimonial-stars">⭐⭐⭐⭐⭐</div>
+              <p class="testimonial-text">PawFinder is an absolute lifesaver! When my cat Luna went missing, I was devastated. Within 6 hours of posting, a community member spotted her. I can't thank this platform enough!</p>
+              <div class="testimonial-author">
+                <div class="testimonial-avatar">EW</div>
+                <div class="testimonial-author-info">
+                  <div class="testimonial-name">Emily Watson</div>
+                  <div class="testimonial-role">Cat Owner, New York</div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="testimonial-card">
+            <div class="testimonial-card-inner">
+              <div class="testimonial-stars">⭐⭐⭐⭐⭐</div>
+              <p class="testimonial-text">I volunteer as a PawFinder community searcher. We've helped dozens of pets in our neighborhood get home. The alert system is incredibly fast and effective.</p>
+              <div class="testimonial-author">
+                <div class="testimonial-avatar">MC</div>
+                <div class="testimonial-author-info">
+                  <div class="testimonial-name">Marcus Chen</div>
+                  <div class="testimonial-role">Community Volunteer, Seattle</div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="testimonial-card">
+            <div class="testimonial-card-inner">
+              <div class="testimonial-stars">⭐⭐⭐⭐⭐</div>
+              <p class="testimonial-text">Our dog Rocky was gone for 3 days. Traditional methods weren't working. PawFinder connected us with a hiker who found Rocky near a trail 10 miles away. Absolutely miraculous!</p>
+              <div class="testimonial-author">
+                <div class="testimonial-avatar">AP</div>
+                <div class="testimonial-author-info">
+                  <div class="testimonial-name">Amanda & Paul</div>
+                  <div class="testimonial-role">Dog Parents, Denver</div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="testimonial-card">
+            <div class="testimonial-card-inner">
+              <div class="testimonial-stars">⭐⭐⭐⭐⭐</div>
+              <p class="testimonial-text">The real-time alert feature is game-changing. I received a notification about a missing dog in my area, spotted him on my morning jog, and helped reunite him with his family same day!</p>
+              <div class="testimonial-author">
+                <div class="testimonial-avatar">KL</div>
+                <div class="testimonial-author-info">
+                  <div class="testimonial-name">Kevin Lee</div>
+                  <div class="testimonial-role">Community Hero, Austin</div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="carousel-controls">
+        <button class="carousel-btn" id="carouselPrev" aria-label="Previous">←</button>
+        <div class="carousel-dots" id="carouselDots">
+          <button class="carousel-dot active" data-index="0" aria-label="Slide 1"></button>
+          <button class="carousel-dot" data-index="1" aria-label="Slide 2"></button>
+          <button class="carousel-dot" data-index="2" aria-label="Slide 3"></button>
+          <button class="carousel-dot" data-index="3" aria-label="Slide 4"></button>
+        </div>
+        <button class="carousel-btn" id="carouselNext" aria-label="Next">→</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════════════════════════
+       ALERT SIGNUP / NEWSLETTER
+       ═══════════════════════════════════════════════════════════ -->
+  <section class="alert-signup" id="alert-signup">
+    <div class="container">
+      <div class="alert-card reveal">
+        <div class="alert-icon">🔔</div>
+        <h2 class="section-title">Get Instant Pet Alerts</h2>
+        <p class="section-subtitle mx-auto">Be the first to know when a pet goes missing near you. Join 85,000+ caring neighbors making a difference.</p>
+        <form class="alert-form" id="alertForm">
+          <input type="email" class="form-input" placeholder="Enter your email" required />
+          <input type="text" class="form-input" placeholder="Your city" />
+          <button type="submit" class="btn btn-accent">Subscribe 🔔</button>
+        </form>
+        <p class="alert-note">🔒 We respect your privacy. Unsubscribe anytime. No spam, ever.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════════════════════════
+       FOOTER
+       ═══════════════════════════════════════════════════════════ -->
+  <footer class="footer" id="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="#" class="nav-logo">
+            <div class="logo-icon">🐾</div>
+            <span>PawFinder</span>
+          </a>
+          <p>Connecting communities to bring lost pets home. Every pet deserves to be found, and every family deserves to be whole again.</p>
+          <div class="footer-social">
+            <a href="#" class="social-link" aria-label="Facebook">f</a>
+            <a href="#" class="social-link" aria-label="Twitter">𝕏</a>
+            <a href="#" class="social-link" aria-label="Instagram">📷</a>
+            <a href="#" class="social-link" aria-label="TikTok">♪</a>
+          </div>
+        </div>
+        <div class="footer-col">
+          <h4>Quick Links</h4>
+          <ul>
+            <li><a href="#missing-pets">Missing Pets</a></li>
+            <li><a href="#report">Report a Pet</a></li>
+            <li><a href="#success-stories">Success Stories</a></li>
+            <li><a href="#how-it-works">How It Works</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Resources</h4>
+          <ul>
+            <li><a href="#">Pet Safety Tips</a></li>
+            <li><a href="#">Microchipping Guide</a></li>
+            <li><a href="#">Lost Pet Checklist</a></li>
+            <li><a href="#">Community Guidelines</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Company</h4>
+          <ul>
+            <li><a href="#">About Us</a></li>
+            <li><a href="#">Volunteer</a></li>
+            <li><a href="#">Privacy Policy</a></li>
+            <li><a href="#">Contact Us</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>© 2026 PawFinder. Made with ❤️ for pet lovers everywhere.</p>
+        <div class="footer-emergency">
+          🚨 Pet Emergency Hotline: <strong>1-800-PAW-FIND</strong>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
